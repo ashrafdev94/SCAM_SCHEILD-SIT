@@ -1,0 +1,17 @@
+{
+  "rows_before_dedup": 5685,
+  "rows_used": 5250,
+  "duplicates_removed": 435,
+  "contradictory_texts_removed": 0,
+  "label_counts": {
+    "legit": 4549,
+    "scam": 701
+  },
+  "sources": {
+    "uci-sms-spam-collection": 5137,
+    "curated-indian": 113
+  },
+  "curated_rows": 113,
+  "seed": 42,
+  "note": "UCI SMS Spam Collection + curated Indian demonstration examples. The benchmark does not represent all Indian financial scams."
+}

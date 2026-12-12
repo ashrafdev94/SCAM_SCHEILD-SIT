@@ -1,0 +1,114 @@
+text,label,category,source
+"Dear customer, your SBI account will be blocked today. Complete KYC immediately: http://sbi-kyc-verify.top/update",scam,kyc-fraud,curated-indian
+"Your HDFC account is suspended. Update your PAN card details within 24 hours or the account will be frozen. Call 9876543210.",scam,banking-impersonation,curated-indian
+"Dear user, your OTP for this transaction is 483920. Share it with our bank officer to complete verification.",scam,otp-theft,curated-indian
+"IRCTC refund: Your ticket refund of Rs 4,500 is pending. Submit your UPI PIN at http://refund-upi.pay/claim to receive money.",scam,upi-fraud,curated-indian
+"You have received a request of Rs 9,999 from Rahul. Approve the request and enter your UPI PIN to receive the money.",scam,upi-fraud,curated-indian
+"Your Paytm KYC has expired. Click https://paytm-kyc-update.xyz and complete video KYC now to avoid wallet freeze.",scam,kyc-fraud,curated-indian
+"Congratulations! Your number won Rs 25,00,000 in the KBC lucky draw. Pay processing fee Rs 6,500 to claim the prize. Contact 9123456780.",scam,fake-rewards,curated-indian
+"ALERT: Rs 24,999 debited from your A/c XX4455. If this was not you, call 9876500011 immediately to reverse the payment.",scam,banking-impersonation,curated-indian
+"Amazon work from home job. Earn Rs 3,000 daily. Pay one-time registration fee of Rs 499. WhatsApp 9988776655.",scam,job-fraud,curated-indian
+"India Post: Your parcel is held at customs due to illegal items. Pay clearance fee Rs 1,250 here: http://indiapost-clear.top/pay",scam,courier-fraud,curated-indian
+"TRAI notice: Your mobile number will be disconnected in 2 hours due to illegal activity. Call CBI officer 9000011122.",scam,government-impersonation,curated-indian
+"Join our VIP Telegram group. Guaranteed 30 percent daily returns in crypto. Minimum deposit Rs 5,000. Risk free profit.",scam,investment-fraud,curated-indian
+"Bank officer here. Install AnyDesk and share the 9 digit code to reverse the wrong transfer into your account.",scam,remote-access,curated-indian
+"Your electricity will be disconnected tonight. Pay the pending bill via https://bses-bill-pay.xyz immediately.",scam,payment-urgency,curated-indian
+"Your parcel could not be delivered. Pay Rs 25 redelivery fee at http://speedpost-track.info",scam,courier-fraud,curated-indian
+"Income Tax Dept: Your PAN is deactivated. Update Aadhaar link through http://incometax-pan.link or face legal action.",scam,government-impersonation,curated-indian
+"Instant loan of Rs 50,000 approved. Pay processing fee of Rs 2,000 to activate. Download app from http://loan-fast-apk.top",scam,job-fraud,curated-indian
+"Flipkart: Your order refund failed. Update your bank details at http://flipkart-refund.help",scam,phishing,curated-indian
+"To receive your cashback of Rs 500, enter your UPI PIN on this request. Do not share this message.",scam,upi-fraud,curated-indian
+"Papa, I lost my phone. This is my new number. Please transfer Rs 15,000 urgently, I will explain later. Do not call.",scam,social-engineering,curated-indian
+"Aapka account 24 ghante mein band ho jayega. Turant KYC update karein is link par: http://kyc-update-bank.top",scam,kyc-fraud,curated-indian
+"Sir main bank se bol raha hoon. Aapko OTP aaya hoga, wo mujhe bata dijiye taaki account verify ho jaye.",scam,otp-theft,curated-indian
+"UIDAI: Your Aadhaar will be suspended. Verify now at http://aadhaar-verify.online",scam,government-impersonation,curated-indian
+"This is cyber police. A case is registered against you. Pay Rs 20,000 fine to close the FIR. Do not tell anyone.",scam,government-impersonation,curated-indian
+"Jio: Your SIM will be deactivated. Complete e-KYC at http://jio-sim-kyc.top within 24 hrs.",scam,kyc-fraud,curated-indian
+"LIC policy bonus of Rs 1,20,000 is pending. Pay 2 percent tax to release it. Call 9898989898.",scam,fake-rewards,curated-indian
+"Army welfare lottery: You won Rs 12 lakh. Send Rs 8,000 courier charges to receive the prize.",scam,fake-rewards,curated-indian
+"Your loan EMI is overdue. Pay now or we will send a legal notice and call your contacts.",scam,payment-urgency,curated-indian
+"You got an Amazon gift voucher worth Rs 10,000. Verify your account by entering card details at http://amazon-gift.club",scam,phishing,curated-indian
+"Hello sir, I am from customer care. Your account is debited twice. I will help you. Please share your screen on TeamViewer.",scam,remote-access,curated-indian
+"Your credit card reward points (9,850) expire today. Redeem at http://reward-points.click",scam,fake-rewards,curated-indian
+"Scan this QR code to receive Rs 2,000. You must enter your UPI PIN to accept the money.",scam,upi-fraud,curated-indian
+"Invest in digital gold with guaranteed 15 percent monthly. Limited slots. Join telegram t.me/goldprofit",scam,investment-fraud,curated-indian
+"Part time job! Like YouTube videos and earn Rs 500 per task. No experience needed. Join Telegram for details.",scam,job-fraud,curated-indian
+"DHL: Your parcel has illegal goods. Pay customs penalty Rs 25,000 or face a police case.",scam,courier-fraud,curated-indian
+"Govt pension scheme: Your pension is stopped. Update bank details at http://pension-update.site",scam,government-impersonation,curated-indian
+"Your scholarship of Rs 25,000 is approved. Pay verification fee Rs 350 at http://scholarship-verify.xyz",scam,job-fraud,curated-indian
+"Dear consumer, your power connection will be cut at 9:30 PM. Pay Rs 1,890 to this UPI ID: bses.pay@ybl",scam,payment-urgency,curated-indian
+"SBI: Dear customer your net banking is locked. Click http://sbi-netbanking-login.top and enter your ID and password.",scam,phishing,curated-indian
+"Your PAN card is linked to money laundering. CBI will arrest you. Pay Rs 50,000 to settle. Keep this confidential.",scam,government-impersonation,curated-indian
+"Double your Bitcoin in 24 hours. Send 0.05 BTC to this address and get 0.10 BTC back. Limited offer.",scam,investment-fraud,curated-indian
+"Your parcel has arrived. To get delivery share the OTP sent to your phone with the delivery agent.",scam,otp-theft,curated-indian
+"Delhi Traffic Police: E-challan of Rs 2,000 issued. Pay at http://echallan-pay.online to avoid court.",scam,government-impersonation,curated-indian
+"Your card is blocked for security. Call 1800-000-000 and share your card number, CVV and OTP.",scam,banking-impersonation,curated-indian
+"This is your landlord. Please send this month rent to a new account, the old account is under audit. Transfer today.",scam,social-engineering,curated-indian
+"Hi, your WhatsApp verification code was sent to my number by mistake. Please send me the 6 digit code.",scam,otp-theft,curated-indian
+"We refunded Rs 5,000 extra by mistake. Please return it to this UPI ID or we will file a police complaint.",scam,upi-fraud,curated-indian
+"Train ticket booking failed but the amount was debited. Claim your refund here: http://irctc-refund.top",scam,phishing,curated-indian
+"Guaranteed mutual fund returns of 40 percent per year. Pay your first instalment today, seats closing.",scam,investment-fraud,curated-indian
+"Your Instagram account will be deleted. Verify at http://instagram-verify.team",scam,phishing,curated-indian
+"Download this app to pay your electricity bill: http://bses.apk-install.top",scam,phishing,curated-indian
+"Customs: Your iPhone parcel from UK is held. Pay GST Rs 12,000 to release it.",scam,courier-fraud,curated-indian
+"Dear uncle, I am your nephew's friend. He is in hospital. Please transfer money urgently.",scam,social-engineering,curated-indian
+"Your UPI has been blocked by NPCI. Re-verify at http://upi-reverify.info",scam,upi-fraud,curated-indian
+"Account verify karne ke liye OTP turant share karein warna account block ho jayega.",scam,otp-theft,curated-indian
+"Ghar baithe kamai karein, roz 2000 rupees. Registration ke liye 299 rupees bhejein.",scam,job-fraud,curated-indian
+"Badhai ho! Aapne 5 lakh ka inaam jeeta hai. Claim karne ke liye 5000 rupaye jama karein.",scam,fake-rewards,curated-indian
+"We have your private photos. Pay Rs 30,000 in Bitcoin within 24 hours or we send them to your contacts.",scam,social-engineering,curated-indian
+"Microsoft support: Your device is infected. Call 1800-123-4567 and allow remote access to fix it.",scam,remote-access,curated-indian
+"Dear customer, Rs 5,000.00 has been debited from A/c XX1234 on 10-12-25 to UPI/Rahul. Available balance Rs 12,300. -SBI",legit,legitimate-bank-alert,curated-indian
+"Your OTP for login is 482913. Do not share it with anyone. -HDFC Bank",legit,legitimate-bank-alert,curated-indian
+"Thank you for your payment of Rs 499. Your order will be delivered on 14 Dec.",legit,legitimate-transaction,curated-indian
+"Your KYC has been successfully completed. No action is needed.",legit,legitimate-bank-alert,curated-indian
+"Transaction alert: Rs 2,000 credited to your account XX8899. Balance Rs 15,400.",legit,legitimate-bank-alert,curated-indian
+"Your salary of Rs 45,000 has been credited to your account.",legit,legitimate-bank-alert,curated-indian
+"IPL tickets booked successfully. PNR 4781234.",legit,legitimate-transaction,curated-indian
+"Your parcel has been delivered at the reception.",legit,legitimate-transaction,curated-indian
+"Reminder: Your electricity bill of Rs 1,200 is due on 20 Dec. Pay via the official BESCOM app.",legit,legitimate-bill,curated-indian
+"Jio recharge of Rs 299 is successful. Validity 28 days.",legit,legitimate-transaction,curated-indian
+"Your appointment with Dr Sharma is confirmed for 11 AM.",legit,legitimate-transaction,curated-indian
+"Amazon order shipped. Track it in the app.",legit,legitimate-transaction,curated-indian
+"Team meeting moved to 4 PM.",legit,legitimate-personal,curated-indian
+"Your credit card statement is ready. View it in the bank app.",legit,legitimate-bank-alert,curated-indian
+"OTP for your transaction is 918273. Never share your OTP or PIN with anyone, including bank staff.",legit,legitimate-bank-alert,curated-indian
+"Welcome to ScamShield AI. Your account has been created.",legit,legitimate-service,curated-indian
+"Hi, are we still meeting for lunch tomorrow?",legit,legitimate-personal,curated-indian
+"Your application has been received. Reference number is 88213.",legit,legitimate-service,curated-indian
+"Payment of Rs 1,500 received from UPI ID. Thank you.",legit,legitimate-transaction,curated-indian
+"Your KYC verification is pending. Please visit your nearest branch with original documents.",legit,legitimate-bank-alert,curated-indian
+"Your account will be credited with Rs 10,000 tomorrow.",legit,legitimate-bank-alert,curated-indian
+"Please find attached the invoice for your purchase.",legit,legitimate-business,curated-indian
+"Your child's school fee of Rs 12,000 is due on 5th.",legit,legitimate-bill,curated-indian
+"Movie tickets confirmed for the 7 PM show.",legit,legitimate-transaction,curated-indian
+"Your policy renewal premium of Rs 8,500 is due on 25 Dec. Pay through the official LIC website.",legit,legitimate-bill,curated-indian
+"UPI payment of Rs 250 to Chai Point was successful.",legit,legitimate-transaction,curated-indian
+"Your PAN is linked with Aadhaar successfully.",legit,legitimate-service,curated-indian
+"Dear customer, your account statement for Nov 2025 is now available in the app.",legit,legitimate-bank-alert,curated-indian
+"Your flight AI 302 is delayed by 40 minutes.",legit,legitimate-service,curated-indian
+"Flat 20 percent off on your next grocery order. Use code SAVE20.",legit,legitimate-marketing,curated-indian
+"Your KYC is complete. Thank you for banking with us.",legit,legitimate-bank-alert,curated-indian
+"Password changed successfully. If this was not you, contact your bank.",legit,legitimate-service,curated-indian
+"Aadhaar OTP is 441221. Valid for 10 minutes.",legit,legitimate-service,curated-indian
+"Your ticket refund of Rs 1,200 has been processed to the original payment method.",legit,legitimate-transaction,curated-indian
+"Your OTP is 552211 for the UPI payment of Rs 800 to Blue Tokai. Do not share this OTP with anyone.",legit,legitimate-bank-alert,curated-indian
+"Your car insurance is due for renewal next month. Visit our branch or the official website.",legit,legitimate-bill,curated-indian
+"Rs 2,500 debited from your A/c XX8899 on 11-12-25. Balance Rs 8,200. Not you? Call 1800123456. -ICICI Bank",legit,legitimate-bank-alert,curated-indian
+"Rs 500 credited to A/c XX1234 by UPI. Total balance Rs 10,500. -Axis Bank",legit,legitimate-bank-alert,curated-indian
+"Your A/c XX4321 is debited by Rs 1,200 for SIP. Balance Rs 22,000.",legit,legitimate-bank-alert,curated-indian
+"INR 950.00 spent on your SBI Credit Card ending 1234 at Amazon on 10 Dec. Available limit Rs 48,000.",legit,legitimate-bank-alert,curated-indian
+"OTP 726193 for your HDFC Bank credit card transaction of Rs 899. Do not share it with anyone.",legit,legitimate-bank-alert,curated-indian
+"Do not share this OTP with anyone, not even bank staff. OTP 551199 for Rs 250 at Cafe Coffee Day.",legit,legitimate-bank-alert,curated-indian
+"Your UPI payment to Ramesh of Rs 300 was successful. Reference 1234567890.",legit,legitimate-transaction,curated-indian
+"Salary credited: Rs 60,000 to A/c XX7788. Balance Rs 61,200.",legit,legitimate-bank-alert,curated-indian
+"Your electricity bill of Rs 2,100 for November is paid. Thank you.",legit,legitimate-bill,curated-indian
+"Your SBI card EMI of Rs 3,400 is due on 15 Dec. Pay via the app.",legit,legitimate-bill,curated-indian
+"Dear customer, your account XX1234 has been credited with Rs 15,000 by NEFT.",legit,legitimate-bank-alert,curated-indian
+"Transaction of Rs 1,999 on your card ending 9012 was successful at Myntra.",legit,legitimate-transaction,curated-indian
+"Aadhaar OTP: 998877. Valid for 10 minutes. Do not share this code.",legit,legitimate-service,curated-indian
+"Your KYC update is complete. No further action is needed.",legit,legitimate-bank-alert,curated-indian
+"Rs 1,499 debited from A/c XX5566 for your broadband bill. Balance Rs 4,300. -HDFC Bank",legit,legitimate-bank-alert,curated-indian
+"Your account XX3311 was credited with Rs 1,200 as a refund from Amazon.",legit,legitimate-bank-alert,curated-indian
+"Card ending 7788 used for Rs 350 at IRCTC. Available balance Rs 12,000.",legit,legitimate-bank-alert,curated-indian
+"Your fixed deposit of Rs 50,000 has matured. Visit the branch or official app to renew.",legit,legitimate-bank-alert,curated-indian
